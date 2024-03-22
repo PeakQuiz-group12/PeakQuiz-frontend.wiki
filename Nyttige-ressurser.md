@@ -1,5 +1,5 @@
 Quiz-inspo:
-- [Sporcle](https://www.sporcle.com)
+- [Sporcle](https://www.sporcle.com/type/classic)
 - [Jetpunk](https://www.jetpunk.com)
 - [Quizlet](https://quizlet.com)
 
