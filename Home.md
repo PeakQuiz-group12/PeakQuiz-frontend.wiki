@@ -5,6 +5,8 @@ Welcome to the PeakQuiz-frontend wiki!
 
 [Wireframes](Wireframes)
 
+[Farge](Color-scheme)
+
 ---
 ### Diverse
 [Nyttige ressurser](Nyttige-ressurser)
